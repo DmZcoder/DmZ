@@ -75,7 +75,7 @@ This project is licensed under the MIT License.
 
 A tech enthusiast building lightweight and powerful CLI tools for terminal lovers.
 
-🐙 **GitHub:** DmZcoder (https://github.com/WasiaL007)
+🐙 **GitHub:** DmZcoder (https://github.com/Dmzcoder)
 
 ## 📌 Version
 
@@ -85,7 +85,7 @@ A tech enthusiast building lightweight and powerful CLI tools for terminal lover
 
 ## 📊 GitHub Stats
 
-![Wasi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DmZcoder&show_icons=true&theme=tokyonight)
+![DmZ's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DmZcoder&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DmZcoder&layout=compact&theme=tokyonight)
 ---
