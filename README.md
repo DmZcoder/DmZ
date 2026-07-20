@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=Python+Developer;Linux+Enthusiast;Termux+Tool+Creator;Open+Source+Contributor;Problem+Solver" alt="Typing SVG"/>
 </p>
 
-<h2 align="center">👋 Hi there, I am Wasi AL</h2>
+<h2 align="center">👋 Hi there, I am DmZcoder</h2>
 
 <p align="center">
 A passionate developer and open-source enthusiast.
@@ -18,7 +18,7 @@ A passionate developer and open-source enthusiast.
 
 ## 📂 Featured Project
 
-### Wasi_aL_OS v1.6
+### DmZcoder_OS v1.6
 
 A colorful terminal-based mini operating system simulation for Termux.
 
@@ -26,7 +26,7 @@ A colorful terminal-based mini operating system simulation for Termux.
 
 ## 📦 Installation Guide
 
-Choose one of the options below depending on how you want to use **WASI AL OS**.
+Choose one of the options below depending on how you want to use **DmZcoder**.
 
 ### 🖥️ Run Terminal Version
 
@@ -35,29 +35,29 @@ Run the Python-based terminal operating system.
 ```bash
 pkg update -y
 pkg install git python -y
-git clone https://github.com/WasiaL007/Wasi_aL_OS-Termux.git
-cd Wasi_aL_OS-Termux
+git clone https://github.com/DmZcoder/DmZcoder_OS-Termux.git
+cd DmZ_OS-Termux
 python run.py
 ```
 
 ### 📱 Install Android APK
 
-Download WASI AL OS APK and open the Android Package Installer automatically.
+Download DmZcoder OS APK and open the Android Package Installer automatically.
 
 ```bash
 pkg update -y
 pkg install git -y
-git clone https://github.com/WasiaL007/Wasi_aL_OS-Termux.git
-cd Wasi_aL_OS-Termux
+git clone https://github.com/DmZcoder/DmZcoder_OS-Termux.git
+cd DmZcoder_OS-Termux
 bash install.sh
 ```
 
 ## ⚡ Quick Run
 
-Already installed? Launch **WASI AL OS** instantly with one command:
+Already installed? Launch **DmZcoder** instantly with one command:
 
 ```bash
-cd ~/Wasi_aL_OS-Termux && clear && python run.py
+cd ~/DmZcoder_OS-Termux && clear && python run.py
 ```
 ## ⭐ Support
 
@@ -71,11 +71,11 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Developer
 
-**Wasi Al**
+**DmZcoder**
 
 A tech enthusiast building lightweight and powerful CLI tools for terminal lovers.
 
-🐙 **GitHub:** [WasiaL007](https://github.com/WasiaL007)
+🐙 **GitHub:** DmZcoder (https://github.com/WasiaL007)
 
 ## 📌 Version
 
@@ -85,13 +85,13 @@ A tech enthusiast building lightweight and powerful CLI tools for terminal lover
 
 ## 📊 GitHub Stats
 
-![Wasi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WasiaL007&show_icons=true&theme=tokyonight)
+![Wasi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DmZcoder&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WasiaL007&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DmZcoder&layout=compact&theme=tokyonight)
 ---
 
 <p align="center">
-⭐ If you like <b>WASI AL OS</b>, consider giving this repository a Star ⭐
+If you like <b>DmXcoder OS</b>, consider giving this repository a Star
 <br><br>
-Made with ❤️ by <b>Wasi Al</b> using 🐍 Python for 📱 Termux
+Made with ❤️ by <b>DmZcoder</b> using 🐍 Python for 📱 Termux
 </p>
