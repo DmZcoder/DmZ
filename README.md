@@ -1,2 +1,7 @@
 # DmZ
-Personal profile repository for DmZ. Showcasing projects, skills, and open-source contributions.
+
+Hi, I'm DmZ 👋
+
+💻 Python Developer  
+🤖 Telegram Bot Developer  
+🚀 Building automation tools and open-source projects.
