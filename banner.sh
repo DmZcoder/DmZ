@@ -25,16 +25,16 @@ print_center() {
 echo -e "${CYAN}╔══════════════════════════════════════════════════════╗${RESET}"
 echo -e "${CYAN}║                                                      ║${RESET}"
 
-print_center "$YELLOW" " _      _____   ________  ___   __"
-print_center "$YELLOW" "| | /| / / _ | / __/  _/ / _ | / /"
-print_center "$YELLOW" "| |/ |/ / __ |_\ \_/ /  / __ |/ /__"
-print_center "$YELLOW" "|__/|__/_/ |_/___/___/ /_/ |_/____/"
+print_center "$YELLOW" " _____  __  __  _____ "
+print_center "$YELLOW" "|  __ \|  \/  |/ ____|"
+print_center "$YELLOW" "| |  | | \  / | (___  "
+print_center "$YELLOW" "|_|  |_|_|\/|_|\_____|"
 
 echo -e "${CYAN}║                                                      ║${RESET}"
 
-print_center "$GREEN" "SYSTEM : ONLINE   |   USER : WASI"
-print_center "$MAGENTA" "OS : WASI AL OS v1.6"
-print_center "$BLUE" "Developer : Wasi aL"
+print_center "$GREEN" "SYSTEM : ONLINE   |   USER : DMZCODER"
+print_center "$MAGENTA" "OS : DMZ OS v1.6"
+print_center "$BLUE" "Developer : DmZcoder"
 
 DATE_TEXT="DATE: $(date '+%a %d %b %Y %H:%M')"
 print_center "$YELLOW" "$DATE_TEXT"
